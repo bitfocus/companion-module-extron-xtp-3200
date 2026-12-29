@@ -1,19 +1,12 @@
 {
 	"name": "extron-xtp-3200",
-	"version": "1.0.2",
-	"api_version": "1.0.0",
-	"keywords": [
-		"Protocol",
-		"Sis",
-		"Matrix"
-	],
-	"manufacturer": "Extron",
-	"product": "XTP II Crosspoint 3200 Matrix",
-	"shortname": "XTP 3200",
-	"description": "XTP 3200 plugin for Companion",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
 	},
 	"author": "Jeffrey Davidsz <jeffrey.davidsz@vicreo.eu>",
 	"license": "MIT",
@@ -24,5 +17,18 @@
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-extron-xtp-3200.git"
-	}
+	},
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
