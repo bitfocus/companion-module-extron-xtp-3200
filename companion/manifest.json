@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "extron-xtp-3200",
+	"name": "extron-xtp-3200",
+	"shortname": "XTP 3200",
+	"description": "Controls an Extron XTP II CrossPoint 3200 matrix switcher",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-extron-xtp-3200.git",
+	"bugs": "https://github.com/bitfocus/companion-module-extron-xtp-3200/issues",
+	"maintainers": [
+		{
+			"name": "Jeffrey Davidsz",
+			"email": "jeffrey.davidsz@vicreo.eu"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Extron",
+	"products": ["XTP II CrossPoint 3200"],
+	"keywords": ["Matrix", "SIS", "Video"]
+}
